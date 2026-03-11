@@ -1,0 +1,9 @@
+# Flyway database migrations
+# 
+# Migration files will be placed here following the naming convention:
+# V{version}__{description}.sql
+# 
+# Example:
+# - V001__create_identity_tables.sql
+# - V002__create_crm_tables.sql
+# - V003__create_catalog_tables.sql
